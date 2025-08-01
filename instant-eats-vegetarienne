@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instant Eats - Strawberry Toast & Ricotta Cloud</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial Rounded MT Bold', 'Helvetica Neue', sans-serif;
+      background-color: #FFEEE9;
+      color: #2D1C1C;
+      padding: 10vh 8vw;
+      line-height: 1.8;
+    }
+    .title {
+      font-size: 3.2em;
+      color: #34C88A;
+      font-weight: bold;
+      text-shadow: 0 0 12px #b4f5dd;
+      margin-bottom: 5vh;
+    }
+    .platforms {
+      font-size: 1.2em;
+      color: #34C88A;
+      margin-bottom: 10vh;
+    }
+    .card {
+      background-color: #FFF3F1;
+      border-radius: 40px;
+      padding: 8vh 6vw;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    }
+    .section, .step {
+      margin-bottom: 6vh;
+      font-size: 1.25em;
+    }
+    .highlight {
+      background-color: #FFE0D6;
+      border-left: 8px solid #34C88A;
+      padding: 3vh 4vw;
+      border-radius: 30px;
+      margin-bottom: 6vh;
+      font-size: 1.1em;
+    }
+    .funfact {
+      background-color: #FFF5E0;
+    }
+    b {
+      color: #4B2F2F;
+    }
+    ul.ingredients {
+      margin: 2vh 0 6vh 2vw;
+      font-size: 1.2em;
+      color: #3B2C2C;
+    }
+    ul.ingredients li {
+      margin-bottom: 0.8em;
+    }
+    .emoji {
+      font-size: 1.6em;
+      margin-right: 10px;
+    }
+    @media (max-width: 768px) {
+      .title {
+        font-size: 2.4em;
+        margin-bottom: 5vh;
+      }
+      .card {
+        padding: 6vh 4vw;
+      }
+      .section, .step, .highlight {
+        font-size: 1.2em;
+        margin-bottom: 5vh;
+      }
+      ul.ingredients {
+        font-size: 1.1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="title">🍓 Strawberry Toast & Ricotta Cloud</div>
+  <div class="platforms">Disponible sur TikTok • Insta • Web</div>
+
+  <div class="card">
+
+    <div class="section"><b>Temps :</b> 10 min &nbsp;&nbsp;|&nbsp;&nbsp; <b>Style :</b> Brunch sucré & tendance</div>
+
+    <div class="section"><b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>1 belle tranche de pain brioché (épaisse)</li>
+        <li>100g de ricotta fouettée</li>
+        <li>6-8 fraises fraîches</li>
+        <li>Un filet de citron vert</li>
+        <li>2 feuilles de menthe fraîche</li>
+        <li>Un peu de miel (facultatif)</li>
+        <li>Une pincée de fleur de sel</li>
+        <li>Un zeste de citron</li>
+      </ul>
+    </div>
+
+    <div class="step"><b>1.</b> Fais griller la tranche de pain brioché jusqu’à ce qu’elle soit dorée et moelleuse.</div>
+
+    <div class="highlight">💡 Astuce chef : Frotte la poêle avec un peu de beurre demi-sel pour plus de goût et un croustillant parfait.</div>
+
+    <div class="step"><b>2.</b> Étale généreusement la ricotta fouettée ou un fromage frais doux sur le pain chaud.</div>
+
+    <div class="highlight funfact">📚 Fun Fact : La ricotta est un fromage au lait re-cuit, plus léger et soyeux, idéal pour un brunch équilibré.</div>
+
+    <div class="step"><b>3.</b> Coupe les fraises en fines tranches et dispose-les en éventail sur la ricotta.</div>
+
+    <div class="highlight">💡 Pour sublimer : ajoute un filet de citron vert ou de miel, puis décore avec les feuilles de menthe fraîche.</div>
+
+    <div class="step"><b>4.</b> Finalise avec une pincée de fleur de sel et un zeste de citron pour un contraste délicat.</div>
+
+    <div class="highlight funfact">📸 #InstaBrunch : Cette recette est très populaire sur les réseaux, parfaite pour impressionner tes amis !</div>
+
+  </div>
+</body>
+</html>
